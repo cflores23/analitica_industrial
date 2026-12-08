@@ -2,7 +2,7 @@
 
 **Caso de estudio:** detección de anomalías ligera, vida útil restante, optimización multiobjetivo de la producción, reporte automático de turno y asistente de mantenimiento, sobre una planta de inyección de plástico simulada.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/github/cflores23/NOMBRE-DEL-REPO/blob/main/analitica_industrial_simulada.ipynb](https://colab.research.google.com/drive/1qkkPNPwdN3gJO4tIooYRUrrDb_hwj4DC#scrollTo=YzlClFvCNwSn))
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)]([[https://colab.research.google.com/github/cflores23/NOMBRE-DEL-REPO/blob/main/analitica_industrial_simulada.ipynb])
 
 > ⚠️ **Todos los datos son simulados.** Este repositorio muestra un método y compara enfoques en condiciones controladas. **No** demuestra el ahorro ni el desempeño que se obtendría en una planta real.
 
