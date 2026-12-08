@@ -39,12 +39,12 @@ El cuaderno recorre el flujo completo y compara alternativas en cada paso:
 Las lecciones completas, incluidos los errores y lo que no funcionó, están en la **sección 10 del cuaderno**.
 
 ## Vistazo
-
+<!--
 ![Detección EWMA](imagenes/03_deteccion_ewma.png)
 ![Vida útil restante](imagenes/04_rul_m3.png)
 ![Frente de Pareto](imagenes/05_pareto_nsga2.png)
 ![Plan de producción](imagenes/06_gantt_nsga2.png)
-
+-->
 ## Cómo ejecutarlo
 
 1. Abre el cuaderno en Colab con el botón de arriba (o súbelo a Google Colab).
